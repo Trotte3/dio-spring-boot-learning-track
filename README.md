@@ -1,3 +1,7 @@
+> ### 🎙️ Minha entrega do Projeto Final (DIO · Globant Java & Spring Boot AI Developer)
+> Fork com melhorias no projeto **05-spring-ai**: nova ferramenta de IA para resumo de gastos, endpoint `GET /transactions/summary`, validações antes de salvar transações, correção da conversão centavos → reais e testes unitários.
+> 👉 Detalhes, como executar e como testar: **[05-spring-ai/README.md](05-spring-ai/README.md)**
+
 # DIO Spring Boot Learning Track
 
 This repository contains a DIO Spring Boot learning track organized as incremental modules.
