@@ -11,6 +11,7 @@ public record TransactionOutput(String id, String description, String category, 
                 transaction.getId().uuid().toString(),
                 transaction.getDescription(),
                 transaction.getCategory().name(),
-                BigDecimal.valueOf(transaction.getAmount()).setScale(2, RoundingMode.HALF_UP).doubleValue());
+                // o valor é persistido em centavos; aqui é convertido para reais (ex.: 15050 -> 150.50)
+                BigDecimal.valueOf(transaction.getAmount()).movePointLeft(2).setScale(2, RoundingMode.HALF_UP).doubleValue());
     }
 }
